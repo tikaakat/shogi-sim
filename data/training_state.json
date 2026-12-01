@@ -1,5 +1,5 @@
 {
-  "opponent_think_ms": 230,
+  "opponent_think_ms": 180,
   "win_rate_history": [
     {
       "generation": 0,
@@ -1260,24 +1260,29 @@
       "generation": 502,
       "win_rate": 0.4,
       "opponent_think_ms": 230
+    },
+    {
+      "generation": 504,
+      "win_rate": 0.2,
+      "opponent_think_ms": 230
     }
   ],
   "active_population_ids": [
-    "G499-6F4",
-    "G501-6954",
-    "G501-555A",
-    "G495-5D7C",
-    "G501-4268",
-    "G499-B4C",
-    "G497-9886",
-    "G501-251E",
     "G503-3D3Di",
-    "G503-831i",
+    "G501-555A",
     "G503-73FC",
-    "G503-A687",
-    "G503-4F29",
     "G503-72DF",
+    "G499-B4C",
+    "G501-6954",
+    "G503-16CB",
     "G503-58AC",
-    "G503-16CB"
+    "G505-AA80i",
+    "G505-8BAFi",
+    "G505-62FD",
+    "G505-695F",
+    "G505-591D",
+    "G505-535",
+    "G505-2D34",
+    "G505-32F9"
   ]
 }
