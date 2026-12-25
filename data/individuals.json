@@ -186826,7 +186826,7 @@
       "king_safety_weight": 7.102956925557283,
       "aggression_weight": -3.438870270138512
     },
-    "elo": 11025.130590523768,
+    "elo": 10976.985435525694,
     "match_history": [
       {
         "opponent": "G617-6DAC",
@@ -186937,6 +186937,26 @@
         "opponent": "G627-593",
         "result": "win",
         "generation": 628
+      },
+      {
+        "opponent": "G629-9C21",
+        "result": "win",
+        "generation": 630
+      },
+      {
+        "opponent": "G627-81C0",
+        "result": "loss",
+        "generation": 630
+      },
+      {
+        "opponent": "G625-7342",
+        "result": "loss",
+        "generation": 630
+      },
+      {
+        "opponent": "G629-B60Ai",
+        "result": "loss",
+        "generation": 630
       }
     ],
     "family_label": "B"
@@ -187495,7 +187515,7 @@
       "king_safety_weight": 6.372322104039552,
       "aggression_weight": 0.19218574050093906
     },
-    "elo": 1630.5582323855892,
+    "elo": 1685.5655717636105,
     "match_history": [
       {
         "opponent": "G625-3659i",
@@ -187536,6 +187556,26 @@
         "opponent": "G627-81C0",
         "result": "loss",
         "generation": 628
+      },
+      {
+        "opponent": "G627-5E56i",
+        "result": "win",
+        "generation": 630
+      },
+      {
+        "opponent": "G629-A76Ci",
+        "result": "win",
+        "generation": 630
+      },
+      {
+        "opponent": "G629-9316",
+        "result": "win",
+        "generation": 630
+      },
+      {
+        "opponent": "G629-61E4",
+        "result": "loss",
+        "generation": 630
       }
     ],
     "family_label": "Ss"
@@ -187617,7 +187657,7 @@
       "king_safety_weight": 7.102956925557283,
       "aggression_weight": -3.438870270138512
     },
-    "elo": 11007.995743524902,
+    "elo": 11040.053189923665,
     "match_history": [
       {
         "opponent": "G621-8C68",
@@ -187658,6 +187698,26 @@
         "opponent": "G627-7509",
         "result": "win",
         "generation": 628
+      },
+      {
+        "opponent": "G629-1964",
+        "result": "loss",
+        "generation": 630
+      },
+      {
+        "opponent": "G629-B245",
+        "result": "win",
+        "generation": 630
+      },
+      {
+        "opponent": "G621-3361",
+        "result": "win",
+        "generation": 630
+      },
+      {
+        "opponent": "G627-B261",
+        "result": "win",
+        "generation": 630
       }
     ],
     "family_label": "B"
@@ -188064,7 +188124,7 @@
       "king_safety_weight": 10.465283043075804,
       "aggression_weight": 0.5879463800967688
     },
-    "elo": 1555.9416064658026,
+    "elo": 1524.6201411477825,
     "match_history": [
       {
         "opponent": "G627-8495i",
@@ -188085,6 +188145,26 @@
         "opponent": "G627-2837",
         "result": "win",
         "generation": 628
+      },
+      {
+        "opponent": "G625-13AEi",
+        "result": "loss",
+        "generation": 630
+      },
+      {
+        "opponent": "G629-B60Ai",
+        "result": "loss",
+        "generation": 630
+      },
+      {
+        "opponent": "G627-593",
+        "result": "loss",
+        "generation": 630
+      },
+      {
+        "opponent": "G629-B245",
+        "result": "loss",
+        "generation": 630
       }
     ],
     "family_label": "Vs"
@@ -188115,7 +188195,7 @@
       "king_safety_weight": 7.102956925557283,
       "aggression_weight": -3.438870270138512
     },
-    "elo": 10992.578352773082,
+    "elo": 10993.018515623742,
     "match_history": [
       {
         "opponent": "G627-81C0",
@@ -188136,6 +188216,26 @@
         "opponent": "G625-4294",
         "result": "win",
         "generation": 628
+      },
+      {
+        "opponent": "G627-593",
+        "result": "win",
+        "generation": 630
+      },
+      {
+        "opponent": "G629-9316",
+        "result": "loss",
+        "generation": 630
+      },
+      {
+        "opponent": "G627-7509",
+        "result": "win",
+        "generation": 630
+      },
+      {
+        "opponent": "G625-7342",
+        "result": "loss",
+        "generation": 630
       }
     ],
     "family_label": "B"
@@ -188217,7 +188317,7 @@
       "king_safety_weight": 6.213951485892219,
       "aggression_weight": -3.371217257464103
     },
-    "elo": 10998.662851887657,
+    "elo": 10997.804159070269,
     "match_history": [
       {
         "opponent": "G621-3361",
@@ -188238,6 +188338,26 @@
         "opponent": "G625-7342",
         "result": "loss",
         "generation": 628
+      },
+      {
+        "opponent": "G629-9316",
+        "result": "loss",
+        "generation": 630
+      },
+      {
+        "opponent": "G627-593",
+        "result": "win",
+        "generation": 630
+      },
+      {
+        "opponent": "G627-B261",
+        "result": "loss",
+        "generation": 630
+      },
+      {
+        "opponent": "G629-1964",
+        "result": "win",
+        "generation": 630
       }
     ],
     "family_label": "B"
@@ -188268,7 +188388,7 @@
       "king_safety_weight": 8.394725109938133,
       "aggression_weight": -3.3503636455512136
     },
-    "elo": 11039.780799744995,
+    "elo": 11037.093406500131,
     "match_history": [
       {
         "opponent": "G627-B261",
@@ -188319,6 +188439,26 @@
         "result": "win",
         "generation": 628,
         "color": "gote"
+      },
+      {
+        "opponent": "G629-AF02",
+        "result": "win",
+        "generation": 630
+      },
+      {
+        "opponent": "G621-3361",
+        "result": "win",
+        "generation": 630
+      },
+      {
+        "opponent": "G629-61E4",
+        "result": "loss",
+        "generation": 630
+      },
+      {
+        "opponent": "G629-9C21",
+        "result": "loss",
+        "generation": 630
       }
     ],
     "family_label": "B"
@@ -188400,7 +188540,7 @@
       "king_safety_weight": 7.102956925557283,
       "aggression_weight": -3.6739510936344972
     },
-    "elo": 10973.063837045684,
+    "elo": 10960.56712116924,
     "match_history": [
       {
         "opponent": "G627-2837",
@@ -188421,6 +188561,26 @@
         "opponent": "G621-3361",
         "result": "loss",
         "generation": 628
+      },
+      {
+        "opponent": "G627-B261",
+        "result": "loss",
+        "generation": 630
+      },
+      {
+        "opponent": "G627-7509",
+        "result": "loss",
+        "generation": 630
+      },
+      {
+        "opponent": "G627-5E56i",
+        "result": "win",
+        "generation": 630
+      },
+      {
+        "opponent": "G629-AF02",
+        "result": "win",
+        "generation": 630
       }
     ],
     "family_label": "B"
@@ -188451,8 +188611,29 @@
       "king_safety_weight": 6.082913358008433,
       "aggression_weight": -3.6528164713292877
     },
-    "elo": 1500.0,
-    "match_history": [],
+    "elo": 1566.7058145047345,
+    "match_history": [
+      {
+        "opponent": "G629-A76Ci",
+        "result": "loss",
+        "generation": 630
+      },
+      {
+        "opponent": "G627-5E56i",
+        "result": "win",
+        "generation": 630
+      },
+      {
+        "opponent": "G629-B245",
+        "result": "win",
+        "generation": 630
+      },
+      {
+        "opponent": "G621-3361",
+        "result": "win",
+        "generation": 630
+      }
+    ],
     "family_label": "On"
   },
   {
@@ -188481,8 +188662,29 @@
       "king_safety_weight": 22.592451335701643,
       "aggression_weight": -2.637368421147391
     },
-    "elo": 1500.0,
-    "match_history": [],
+    "elo": 1569.6083114352643,
+    "match_history": [
+      {
+        "opponent": "G629-B60Ai",
+        "result": "win",
+        "generation": 630
+      },
+      {
+        "opponent": "G625-13AEi",
+        "result": "loss",
+        "generation": 630
+      },
+      {
+        "opponent": "G629-AF02",
+        "result": "win",
+        "generation": 630
+      },
+      {
+        "opponent": "G629-9316",
+        "result": "win",
+        "generation": 630
+      }
+    ],
     "family_label": "Xw"
   },
   {
@@ -188511,8 +188713,29 @@
       "king_safety_weight": 7.102956925557283,
       "aggression_weight": -3.438870270138512
     },
-    "elo": 11039.780799744995,
-    "match_history": [],
+    "elo": 10957.636604273132,
+    "match_history": [
+      {
+        "opponent": "G627-81C0",
+        "result": "loss",
+        "generation": 630
+      },
+      {
+        "opponent": "G629-9C21",
+        "result": "loss",
+        "generation": 630
+      },
+      {
+        "opponent": "G629-A76Ci",
+        "result": "loss",
+        "generation": 630
+      },
+      {
+        "opponent": "G627-593",
+        "result": "loss",
+        "generation": 630
+      }
+    ],
     "family_label": "B"
   },
   {
@@ -188541,8 +188764,29 @@
       "king_safety_weight": 8.394725109938133,
       "aggression_weight": -3.3503636455512136
     },
-    "elo": 11007.995743524902,
-    "match_history": [],
+    "elo": 10976.28381631228,
+    "match_history": [
+      {
+        "opponent": "G625-7342",
+        "result": "win",
+        "generation": 630
+      },
+      {
+        "opponent": "G629-61E4",
+        "result": "loss",
+        "generation": 630
+      },
+      {
+        "opponent": "G629-9C21",
+        "result": "loss",
+        "generation": 630
+      },
+      {
+        "opponent": "G627-7509",
+        "result": "loss",
+        "generation": 630
+      }
+    ],
     "family_label": "B"
   },
   {
@@ -188571,8 +188815,29 @@
       "king_safety_weight": 7.102956925557283,
       "aggression_weight": -3.438870270138512
     },
-    "elo": 11025.130590523768,
-    "match_history": [],
+    "elo": 11057.569673477368,
+    "match_history": [
+      {
+        "opponent": "G621-3361",
+        "result": "loss",
+        "generation": 630
+      },
+      {
+        "opponent": "G629-AF02",
+        "result": "win",
+        "generation": 630
+      },
+      {
+        "opponent": "G629-1964",
+        "result": "win",
+        "generation": 630
+      },
+      {
+        "opponent": "G627-81C0",
+        "result": "win",
+        "generation": 630
+      }
+    ],
     "family_label": "B"
   },
   {
@@ -188601,8 +188866,59 @@
       "king_safety_weight": 7.102956925557283,
       "aggression_weight": -3.438870270138512
     },
-    "elo": 11007.995743524902,
-    "match_history": [],
+    "elo": 11057.424631326074,
+    "match_history": [
+      {
+        "opponent": "G629-B245",
+        "result": "win",
+        "generation": 630
+      },
+      {
+        "opponent": "G629-1964",
+        "result": "win",
+        "generation": 630
+      },
+      {
+        "opponent": "G627-81C0",
+        "result": "win",
+        "generation": 630
+      },
+      {
+        "opponent": "G625-13AEi",
+        "result": "win",
+        "generation": 630
+      },
+      {
+        "opponent": "yaneuraou",
+        "result": "loss",
+        "generation": 630,
+        "color": "sente"
+      },
+      {
+        "opponent": "yaneuraou",
+        "result": "win",
+        "generation": 630,
+        "color": "sente"
+      },
+      {
+        "opponent": "yaneuraou",
+        "result": "win",
+        "generation": 630,
+        "color": "gote"
+      },
+      {
+        "opponent": "yaneuraou",
+        "result": "win",
+        "generation": 630,
+        "color": "gote"
+      },
+      {
+        "opponent": "yaneuraou",
+        "result": "loss",
+        "generation": 630,
+        "color": "gote"
+      }
+    ],
     "family_label": "B"
   },
   {
@@ -188631,8 +188947,29 @@
       "king_safety_weight": 5.380334061602769,
       "aggression_weight": -3.371217257464103
     },
-    "elo": 11007.995743524902,
-    "match_history": [],
+    "elo": 10943.995743524902,
+    "match_history": [
+      {
+        "opponent": "G629-61E4",
+        "result": "loss",
+        "generation": 630
+      },
+      {
+        "opponent": "G625-7342",
+        "result": "loss",
+        "generation": 630
+      },
+      {
+        "opponent": "G629-B60Ai",
+        "result": "loss",
+        "generation": 630
+      },
+      {
+        "opponent": "G627-5E56i",
+        "result": "win",
+        "generation": 630
+      }
+    ],
     "family_label": "B"
   },
   {
@@ -188661,7 +188998,268 @@
       "king_safety_weight": 8.204858096576476,
       "aggression_weight": -3.438870270138512
     },
-    "elo": 10998.662851887657,
+    "elo": 10966.341351504714,
+    "match_history": [
+      {
+        "opponent": "G627-7509",
+        "result": "win",
+        "generation": 630
+      },
+      {
+        "opponent": "G627-B261",
+        "result": "win",
+        "generation": 630
+      },
+      {
+        "opponent": "G625-13AEi",
+        "result": "loss",
+        "generation": 630
+      },
+      {
+        "opponent": "G629-A76Ci",
+        "result": "loss",
+        "generation": 630
+      }
+    ],
+    "family_label": "B"
+  },
+  {
+    "id": "G631-9EACi",
+    "generation": 631,
+    "parent_a_id": null,
+    "parent_b_id": null,
+    "params": {
+      "piece_values": {
+        "P": 109.5438093865097,
+        "L": 451.55208276047046,
+        "N": 450.68898742405503,
+        "S": 538.4954012600039,
+        "G": 768.5193126229285,
+        "B": 891.7625007793338,
+        "R": 1141.9008031325327,
+        "K": 16013.893592598011,
+        "+P": 567.3264392252826,
+        "+L": 607.5449668034532,
+        "+N": 541.8118833895422,
+        "+S": 677.9400891420376,
+        "+B": 1264.3353304431837,
+        "+R": 1267.0008105390518
+      },
+      "mobility_weight": 1.4415099628390804,
+      "king_safety_weight": 13.54840158419442,
+      "aggression_weight": 2.0327554705276674
+    },
+    "elo": 1500.0,
+    "match_history": [],
+    "family_label": "Qt"
+  },
+  {
+    "id": "G631-7F2Bi",
+    "generation": 631,
+    "parent_a_id": null,
+    "parent_b_id": null,
+    "params": {
+      "piece_values": {
+        "P": 107.54490719312406,
+        "L": 395.7506775764383,
+        "N": 489.36301689316326,
+        "S": 635.1436255019778,
+        "G": 790.8589993136516,
+        "B": 799.2001958725791,
+        "R": 1051.8563717032243,
+        "K": 15385.262962986666,
+        "+P": 456.2639966260952,
+        "+L": 539.7197875250853,
+        "+N": 590.6634537017165,
+        "+S": 572.4838608276281,
+        "+B": 1146.721983469727,
+        "+R": 1398.211496572066
+      },
+      "mobility_weight": 2.049658579769301,
+      "king_safety_weight": 5.768082759427351,
+      "aggression_weight": 1.9403824114643475
+    },
+    "elo": 1500.0,
+    "match_history": [],
+    "family_label": "Su"
+  },
+  {
+    "id": "G631-71C4i",
+    "generation": 631,
+    "parent_a_id": null,
+    "parent_b_id": null,
+    "params": {
+      "piece_values": {
+        "P": 91.3087650057689,
+        "L": 391.18691364185867,
+        "N": 469.5284905314278,
+        "S": 661.586899393719,
+        "G": 707.0184902191127,
+        "B": 1013.6106907210293,
+        "R": 1077.3853241786094,
+        "K": 14280.089805251679,
+        "+P": 517.079658748437,
+        "+L": 570.453913679766,
+        "+N": 573.2247298604199,
+        "+S": 681.192004429486,
+        "+B": 1185.4289931031176,
+        "+R": 1457.8549532927702
+      },
+      "mobility_weight": 6.015381044849391,
+      "king_safety_weight": 23.074715823985063,
+      "aggression_weight": 1.098194171762569
+    },
+    "elo": 1500.0,
+    "match_history": [],
+    "family_label": "Xj"
+  },
+  {
+    "id": "G631-68C4",
+    "generation": 631,
+    "parent_a_id": "G625-7342",
+    "parent_b_id": "G627-81C0",
+    "params": {
+      "piece_values": {
+        "P": 72.5049213355018,
+        "L": 567.0134124894658,
+        "N": 337.25345124366146,
+        "S": 990.0815525627047,
+        "G": 489.08765789891356,
+        "B": 436.99545325219617,
+        "R": 244.04544187141502,
+        "K": 19328.12499207718,
+        "+P": 1026.3877906894857,
+        "+L": 2268.9169304415063,
+        "+N": 582.7789555614661,
+        "+S": 639.9781158964591,
+        "+B": 1013.4613422053275,
+        "+R": 798.8616519332242
+      },
+      "mobility_weight": 5.44314427713315,
+      "king_safety_weight": 8.394725109938133,
+      "aggression_weight": -3.3503636455512136
+    },
+    "elo": 11040.053189923665,
+    "match_history": [],
+    "family_label": "B"
+  },
+  {
+    "id": "G631-6129",
+    "generation": 631,
+    "parent_a_id": "G627-81C0",
+    "parent_b_id": "G625-7342",
+    "params": {
+      "piece_values": {
+        "P": 79.04865136452374,
+        "L": 841.5915109757316,
+        "N": 337.25345124366146,
+        "S": 672.5529722650384,
+        "G": 536.1359521496353,
+        "B": 428.7842841170878,
+        "R": 286.33536962492286,
+        "K": 22144.536176423968,
+        "+P": 1109.1241615710617,
+        "+L": 1511.714180277057,
+        "+N": 636.2009608832302,
+        "+S": 468.9912776274804,
+        "+B": 1168.0135313436824,
+        "+R": 1036.5222853507823
+      },
+      "mobility_weight": 7.143090015888818,
+      "king_safety_weight": 7.102956925557283,
+      "aggression_weight": -3.438870270138512
+    },
+    "elo": 11037.093406500131,
+    "match_history": [],
+    "family_label": "B"
+  },
+  {
+    "id": "G631-F1A",
+    "generation": 631,
+    "parent_a_id": "G625-7342",
+    "parent_b_id": "G627-81C0",
+    "params": {
+      "piece_values": {
+        "P": 72.5049213355018,
+        "L": 567.0134124894658,
+        "N": 337.25345124366146,
+        "S": 990.0815525627047,
+        "G": 409.3533339479753,
+        "B": 436.99545325219617,
+        "R": 244.04544187141502,
+        "K": 19328.12499207718,
+        "+P": 1026.3877906894857,
+        "+L": 1927.0235388902834,
+        "+N": 582.7789555614661,
+        "+S": 639.9781158964591,
+        "+B": 1013.4613422053275,
+        "+R": 798.8616519332242
+      },
+      "mobility_weight": 5.44314427713315,
+      "king_safety_weight": 8.14802113924006,
+      "aggression_weight": -3.3503636455512136
+    },
+    "elo": 11040.053189923665,
+    "match_history": [],
+    "family_label": "B"
+  },
+  {
+    "id": "G631-803E",
+    "generation": 631,
+    "parent_a_id": "G627-81C0",
+    "parent_b_id": "G625-7342",
+    "params": {
+      "piece_values": {
+        "P": 79.04865136452374,
+        "L": 841.5915109757316,
+        "N": 289.55721123794615,
+        "S": 650.9037480697866,
+        "G": 536.1359521496353,
+        "B": 428.7842841170878,
+        "R": 286.33536962492286,
+        "K": 21979.747894217522,
+        "+P": 1109.1241615710617,
+        "+L": 1648.4859711647944,
+        "+N": 699.74881999374,
+        "+S": 468.9912776274804,
+        "+B": 1168.0135313436824,
+        "+R": 885.9864446479438
+      },
+      "mobility_weight": 7.143090015888818,
+      "king_safety_weight": 7.102956925557283,
+      "aggression_weight": -3.438870270138512
+    },
+    "elo": 11037.093406500131,
+    "match_history": [],
+    "family_label": "B"
+  },
+  {
+    "id": "G631-1E82",
+    "generation": 631,
+    "parent_a_id": "G629-9C21",
+    "parent_b_id": "G625-7342",
+    "params": {
+      "piece_values": {
+        "P": 79.04865136452374,
+        "L": 751.7575680670371,
+        "N": 337.25345124366146,
+        "S": 526.0970913322941,
+        "G": 536.1359521496353,
+        "B": 428.7842841170878,
+        "R": 286.33536962492286,
+        "K": 21979.747894217522,
+        "+P": 1109.1241615710617,
+        "+L": 1648.4859711647944,
+        "+N": 656.1165955257334,
+        "+S": 468.9912776274804,
+        "+B": 1168.0135313436824,
+        "+R": 885.9864446479438
+      },
+      "mobility_weight": 6.815717046326621,
+      "king_safety_weight": 7.102956925557283,
+      "aggression_weight": -3.438870270138512
+    },
+    "elo": 11057.569673477368,
     "match_history": [],
     "family_label": "B"
   }
